@@ -13,16 +13,46 @@ A proposta é usar:
 ```text
 data-engineer-open-source-roadmap/
 ├── README.md
+├── LICENSE
+├── .gitignore
+├── .env.example
+├── progresso.xlsx
 ├── 01-fundamentos/
+│   ├── linux.md
+│   ├── redes.md
+│   ├── git.md
+│   └── docker.md
 ├── 02-dados/
+│   ├── sql.md
+│   ├── python.md
+│   ├── postgresql.md
+│   └── apis.md
 ├── 03-engenharia-dados/
+│   ├── airflow.md
+│   ├── dbt.md
+│   ├── spark.md
+│   └── lakehouse.md
 ├── 04-dataops/
+│   ├── cicd.md
+│   ├── testes-qualidade.md
+│   ├── observabilidade.md
+│   └── iac-secrets.md
 ├── 05-streaming-lakehouse/
+│   ├── kafka.md
+│   ├── debezium.md
+│   └── flink.md
 ├── 06-governanca-seguranca/
+│   ├── catalogo-lineage.md
+│   └── seguranca-lgpd.md
 ├── 07-ia-mlops-llmops/
+│   ├── mlops.md
+│   └── llmops-rag.md
 ├── projetos-praticos/
-├── templates/
-└── progresso.xlsx
+│   ├── 01-api-postgres-docker.md
+│   ├── 02-mini-lakehouse-local.md
+│   └── 03-cdc-kafka-debezium.md
+└── templates/
+    └── template-tema.md
 ```
 
 ## Como usar
